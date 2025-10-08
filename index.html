@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SGE ToolCrib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🔧 SGE ToolCrib</h1>
+    <p>Your all-in-one smart converter and calculator hub!</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <button class="tool-btn" data-tool="age">Age Calculator</button>
+      <button class="tool-btn" data-tool="bmi">BMI Calculator</button>
+      <button class="tool-btn" data-tool="temp">Temperature Converter</button>
+      <button class="tool-btn" data-tool="length">Length Converter</button>
+      <button class="tool-btn" data-tool="weight">Weight Converter</button>
+      <button class="tool-btn" data-tool="speed">Speed Converter</button>
+      <button class="tool-btn" data-tool="area">Area Converter</button>
+      <button class="tool-btn" data-tool="time">Time Converter</button>
+      <button class="tool-btn" data-tool="date-diff">Date Difference</button>
+      <button class="tool-btn" data-tool="percentage">Percentage Calculator</button>
+      <button class="tool-btn" data-tool="gpa">GPA Calculator</button>
+      <button class="tool-btn" data-tool="typing">Typing Speed Test</button>
+      <button class="tool-btn" data-tool="wordcount">Word Counter</button>
+      <button class="tool-btn" data-tool="binary">Binary Converter</button>
+      <button class="tool-btn" data-tool="storage">Storage Converter</button>
+      <button class="tool-btn" data-tool="textcase">Text Case Converter</button>
+      <button class="tool-btn" data-tool="love">Love Calculator</button>
+      <button class="tool-btn" data-tool="calorie">Calorie Calculator</button>
+      <button class="tool-btn" data-tool="due">Due Date Calculator</button>
+      <button class="tool-btn" data-tool="password">Password Generator</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made with 💛 by <strong>SGE</strong></p>
+  </footer>
+
+  <!-- Modal for displaying each tool -->
+  <div id="tool-modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="toolContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
